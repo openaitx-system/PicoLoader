@@ -1,3 +1,35 @@
+
+<div align="right">
+  <details>
+    <summary >🌐 Language</summary>
+    <div>
+      <div align="center">
+        <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=en">English</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=zh-CN">简体中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=zh-TW">繁體中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=ja">日本語</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=ko">한국어</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=hi">हिन्दी</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=th">ไทย</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=fr">Français</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=de">Deutsch</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=es">Español</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=it">Italiano</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=ru">Русский</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=pt">Português</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=nl">Nederlands</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=pl">Polski</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=ar">العربية</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=fa">فارسی</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=tr">Türkçe</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=vi">Tiếng Việt</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=id">Bahasa Indonesia</a>
+        | <a href="https://openaitx.github.io/view.html?user=makeo&project=PicoLoader&lang=as">অসমীয়া</
+      </div>
+    </div>
+  </details>
+</div>
+
 # PicoLoader
 This is an ODE-based modchip for the Nintendo GameCube to boot homebrew.\
 Its price and functionality are very similar to [PicoBoot](https://github.com/webhdx/PicoBoot) but it has multiple advantages.
